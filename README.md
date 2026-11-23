@@ -1,4 +1,6 @@
 # Pleb Client
+> **This project is no longer maintained.** Development stopped in December 2025. For a maintained native Linux Nostr client, use [Gossip](https://github.com/mikedilger/gossip). Existing releases remain available on the [Releases](https://github.com/PlebOne/Pleb-Client/releases) page.
+
 
 A native Nostr client for Linux built with Qt/QML and Rust.
 
